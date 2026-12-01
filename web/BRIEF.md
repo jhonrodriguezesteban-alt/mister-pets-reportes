@@ -70,5 +70,6 @@ Pendiente de Mister Pets:
 - [x] Dominio propio: misterpets.co (configurado en el código; falta conectarlo en Vercel y en el proveedor del dominio).
 - [ ] Perfil de Google Maps (Google Business Profile) de la bodega + reseñas de clientes.
 - [ ] Cuentas de Google Analytics y Google Ads (pasar los IDs).
-- [ ] Fotos/video reales de la bodega; testimonios y cifras reales (clientes, ciudades, años).
+- [x] Fotos y video reales de la bodega (carpeta "mr" en Drive, dic 2026).
+- [ ] Testimonios y cifras reales (clientes, ciudades, años).
 - [ ] Confirmar qué líneas se venden por docena o por caja.
