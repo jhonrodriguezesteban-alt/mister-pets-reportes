@@ -3,7 +3,6 @@ import { ArrowRight, ArrowUpRight, ChevronDown, Clock, MapPin, MessageCircle, Ph
 import { Header } from "@/components/header";
 import { SiteFooter } from "@/components/site-footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
-import { CatalogEmbed } from "@/components/catalog-embed";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { HeroCarousel } from "@/components/hero-carousel";
 import { QuoteForm } from "@/components/quote-form";
@@ -135,21 +134,48 @@ export default function Home() {
           </div>
         </section>
 
-        {/* CATÁLOGO */}
+        {/* CATÁLOGO: collages de producto del equipo + enlace al catálogo completo */}
         <section id="catalogo" aria-labelledby="catalogo-titulo" className="scroll-mt-32 bg-durazno-200/60 px-4 py-16 sm:py-24">
-          <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
-            <div className="lg:sticky lg:top-40" data-reveal>
-              <p className="text-sm font-bold tracking-[0.14em] text-cacao uppercase">Catálogo Mayorista 2026</p>
-              <h2 id="catalogo-titulo" className="mt-3 font-display text-4xl font-extrabold tracking-tight text-balance sm:text-5xl">
-                Mira todo el surtido sin salir de aquí.
-              </h2>
-              <p className="mt-5 max-w-md text-lg text-cacao">
-                Pasa las páginas con las flechas. Anota los códigos (MP…) de lo que te interesa y pídenos los precios por WhatsApp.
+          <div className="mx-auto max-w-7xl">
+            <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end" data-reveal>
+              <div>
+                <p className="text-sm font-bold tracking-[0.14em] text-cacao uppercase">Catálogo Mayorista 2026</p>
+                <h2 id="catalogo-titulo" className="mt-3 font-display text-4xl font-extrabold tracking-tight text-balance sm:text-5xl">
+                  Lo que más rota, en un vistazo.
+                </h2>
+              </div>
+              <p className="max-w-md text-lg text-cacao lg:justify-self-end">
+                Mira las referencias completas en el catálogo y pídenos los precios por WhatsApp con los códigos (MP…).
               </p>
-              <CatalogButton className="mt-8">Pedir precios por WhatsApp</CatalogButton>
             </div>
-            <div data-reveal>
-              <CatalogEmbed />
+            <ul className="mt-12 grid gap-4 md:grid-cols-3">
+              {[
+                { t: "Juguetes", s: "Peluches, pelotas, mordedores", img: "/images/productos/juguetes-equipo.jpg", href: "/juguetes-para-mascotas-al-por-mayor", alt: "Cachorro con peluches y juguetes de Mister Pets" },
+                { t: "Comederos", s: "Elevados, dobles, antirreflujo", img: "/images/productos/comederos-equipo.jpg", href: "/comederos-y-fuentes-al-por-mayor", alt: "Gato comiendo de un comedero elevado y modelos de comederos" },
+                { t: "Areneros", s: "Tapados y abiertos, 13 modelos", img: "/images/productos/areneros-equipo.jpg", href: "/areneros-y-productos-de-aseo-al-por-mayor", alt: "Modelos de areneros tapados con gatos" },
+              ].map((x, i) => (
+                <li key={x.t} data-reveal style={{ "--i": i } as React.CSSProperties}>
+                  <a href={x.href} className="group block overflow-hidden rounded-2xl bg-blanco ring-1 ring-arena">
+                    <div className="relative aspect-video overflow-hidden">
+                      <Image src={x.img} alt={x.alt} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.04]" />
+                    </div>
+                    <div className="flex items-center justify-between gap-3 p-5">
+                      <div>
+                        <h3 className="font-display text-2xl font-extrabold">{x.t}</h3>
+                        <p className="text-cacao">{x.s}</p>
+                      </div>
+                      <ArrowUpRight aria-hidden className="size-6 shrink-0 transition-transform duration-300 group-hover:rotate-45" />
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-10 flex flex-col gap-3 sm:flex-row" data-reveal>
+              <a href="/catalogo" className="btn inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-bold ring-2 ring-vino ring-inset hover:bg-vino hover:text-crema">
+                Ver catálogo completo
+                <ArrowRight aria-hidden className="size-4" />
+              </a>
+              <CatalogButton>Pedir precios por WhatsApp</CatalogButton>
             </div>
           </div>
         </section>

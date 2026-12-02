@@ -69,85 +69,110 @@ export function HeroCarousel({ waHref, visitHref }: { waHref: string; visitHref:
       ),
     },
     {
-      id: "gatos",
+      id: "juguetes",
       theme: "vino",
-      eyebrow: "Línea gatos",
-      title: "Todo para el cliente que llega con su gato.",
-      text: "Areneros tapados, fuentes, rascadores, juguetes y pecheras. Lo que piden en mostrador, en un solo pedido.",
-      short: "Areneros, fuentes, rascadores y juguetes en un solo pedido.",
-      cta: { label: "Ver catálogo", href: "#catalogo" },
+      eyebrow: "Juguetes al por mayor",
+      title: "Juguetes que se venden solos en tu vitrina.",
+      text: "Peluches, pelotas de caucho, mordedores e interactivos para perros y gatos. Novedades cada mes.",
+      short: "Peluches, pelotas, mordedores e interactivos.",
+      cta: { label: "Ver juguetes", href: "/juguetes-para-mascotas-al-por-mayor" },
       visual: (
         <>
           <Framed
-            src="/images/productos/fuente.jpg"
-            alt="Gato tomando agua de una fuente para mascotas del catálogo"
-            sizes="(min-width: 1024px) 30vw, 70vw"
-            className="hc-img bottom-[6%] left-[4%] h-[52%] w-[58%] -rotate-3"
+            src="/images/productos/juguetes-equipo.jpg"
+            alt="Cachorro golden con peluches, pelotas y mordedores de Mister Pets"
+            sizes="(min-width: 1024px) 44vw, 92vw"
+            className="hc-img inset-x-[3%] top-[12%] bottom-[10%] -rotate-1"
           />
-          <div className="hc-img absolute right-[4%] bottom-0 h-[92%] w-[52%]">
-            <Image src="/images/gato-recorte.webp" alt="Gato atigrado mirando hacia arriba" fill sizes="(min-width: 1024px) 26vw, 50vw" className="object-contain object-bottom" />
-          </div>
-          <Sticker className="top-[8%] left-[8%] -rotate-12" tone="durazno">
-            13 modelos de areneros
+          <Sticker className="top-[2%] left-[4%] -rotate-12" tone="durazno">
+            Novedades cada mes
           </Sticker>
-          <Sticker className="top-[34%] left-[38%] rotate-6" tone="crema" delay={120}>
-            Fuentes y filtros
-          </Sticker>
-        </>
-      ),
-    },
-    {
-      id: "paseo",
-      theme: "crema",
-      eyebrow: "Ropa y accesorios",
-      title: "Pecheras, collares y traíllas en todas las tallas.",
-      text: "De XXS a XXL, para perros y gatos, con colores que se venden solos en la vitrina.",
-      short: "De XXS a XXL, para perros y gatos.",
-      cta: { label: "Pedir referencias", href: waHref, external: true },
-      visual: (
-        <>
-          <Framed
-            src="/images/productos/accesorios.jpg"
-            alt="Perro pastor australiano con pechera fucsia"
-            sizes="(min-width: 1024px) 34vw, 80vw"
-            className="hc-img top-[8%] right-[4%] h-[62%] w-[70%] rotate-2"
-          />
-          <Framed
-            src="/images/productos/pechera-gato.jpg"
-            alt="Gato con pechera tejida azul y traílla"
-            sizes="(min-width: 1024px) 20vw, 45vw"
-            className="hc-img bottom-[4%] left-[4%] h-[46%] w-[42%] -rotate-6"
-          />
-          <Sticker className="right-[8%] bottom-[8%] rotate-12" tone="vino">
-            Tallas XXS a XXL
-          </Sticker>
-          <Sticker className="top-[2%] left-[10%] -rotate-6" tone="durazno" delay={120}>
+          <Sticker className="right-[2%] bottom-[2%] rotate-6" tone="crema" delay={120}>
             Perros y gatos
           </Sticker>
         </>
       ),
     },
     {
-      id: "visita",
+      id: "gatos",
+      theme: "crema",
+      eyebrow: "Línea gatos",
+      title: "Areneros y todo para el cliente que llega con su gato.",
+      text: "Areneros tapados y abiertos, fuentes, rascadores y juguetes para gato. Lo que piden en mostrador, en un solo pedido.",
+      short: "Areneros, fuentes, rascadores y juguetes para gato.",
+      cta: { label: "Ver areneros", href: "/areneros-y-productos-de-aseo-al-por-mayor" },
+      visual: (
+        <>
+          <Framed
+            src="/images/productos/areneros-equipo.jpg"
+            alt="Modelos de areneros tapados con gatos, del catálogo Mister Pets"
+            sizes="(min-width: 1024px) 34vw, 75vw"
+            className="hc-img top-[10%] left-[2%] h-[64%] w-[72%] -rotate-2"
+          />
+          <div className="hc-img absolute right-0 bottom-0 h-[62%] w-[40%]">
+            <Image src="/images/gato-recorte.webp" alt="" fill sizes="(min-width: 1024px) 20vw, 40vw" className="object-contain object-bottom" />
+          </div>
+          <Sticker className="top-[2%] right-[6%] rotate-12" tone="vino">
+            13 modelos de areneros
+          </Sticker>
+          <Sticker className="bottom-[4%] left-[6%] -rotate-6" tone="durazno" delay={120}>
+            Fuentes y filtros
+          </Sticker>
+        </>
+      ),
+    },
+    {
+      id: "alimentacion",
       theme: "durazno",
+      eyebrow: "Alimentación",
+      title: "Comederos que suben el ticket de cada venta.",
+      text: "Elevados, dobles, antirreflujo y de acero inoxidable, en colores y diseños que llaman la atención.",
+      short: "Elevados, dobles, antirreflujo y de acero.",
+      cta: { label: "Ver comederos", href: "/comederos-y-fuentes-al-por-mayor" },
+      visual: (
+        <>
+          <Framed
+            src="/images/productos/comederos-equipo.jpg"
+            alt="Gato comiendo de un comedero elevado y variedad de comederos Mister Pets"
+            sizes="(min-width: 1024px) 44vw, 92vw"
+            className="hc-img inset-x-[3%] top-[12%] bottom-[10%] rotate-1"
+          />
+          <Sticker className="top-[2%] right-[4%] rotate-12" tone="vino">
+            Elevados y antirreflujo
+          </Sticker>
+          <Sticker className="bottom-[2%] left-[2%] -rotate-6" tone="crema" delay={120}>
+            Acero inoxidable
+          </Sticker>
+        </>
+      ),
+    },
+    {
+      id: "bodega",
+      theme: "vino",
       eyebrow: "Bodega mayorista en Bogotá",
-      title: "Ven a ver el surtido en Puerto Príncipe.",
-      text: "Calle 10 #20-35, Bodega 317. Atendemos con cita de lunes a viernes de 9:00 a.m. a 5:00 p.m. y sábados hasta las 2:00 p.m.",
-      short: "Calle 10 #20-35, Bodega 317. Con cita, de lunes a sábado.",
+      title: "Producto en estantería, listo para despachar.",
+      text: "Visítanos con cita en la Calle 10 #20-35, Bodega 317, CC Puerto Príncipe. Lunes a viernes de 9:00 a.m. a 5:00 p.m. y sábados hasta las 2:00 p.m.",
+      short: "Bodega 317, CC Puerto Príncipe. Con cita, de lunes a sábado.",
       cta: { label: "Agendar cita", href: visitHref, external: true },
       visual: (
         <>
           <Framed
-            src="/images/bodega/entrada-317.jpg"
-            alt="Entrada de la bodega 317 de Mister Pets con estanterías llenas de producto"
-            sizes="(min-width: 1024px) 40vw, 90vw"
-            className="hc-img inset-x-[4%] top-[8%] bottom-[8%] rotate-1"
+            src="/images/bodega/estanterias-2.jpg"
+            alt="Estanterías de la bodega Mister Pets llenas de juguetes y accesorios"
+            sizes="(min-width: 1024px) 34vw, 75vw"
+            className="hc-img top-[6%] right-[2%] h-[60%] w-[74%] rotate-2"
           />
-          <Sticker className="top-[2%] right-[2%] rotate-12" tone="vino">
+          <Framed
+            src="/images/bodega/cajas-mister-pets.jpg"
+            alt="Cajas de areneros Mister Pets listas para despacho"
+            sizes="(min-width: 1024px) 16vw, 36vw"
+            className="hc-img bottom-[4%] left-[4%] h-[52%] w-[34%] -rotate-6"
+          />
+          <Sticker className="top-[2%] left-[6%] -rotate-12" tone="durazno">
             Con cita previa
           </Sticker>
-          <Sticker className="bottom-[2%] left-[2%] -rotate-6" tone="crema" delay={120}>
-            Calle 10 #20-35
+          <Sticker className="right-[6%] bottom-[6%] rotate-6" tone="crema" delay={120}>
+            Despacho a todo el país
           </Sticker>
         </>
       ),
