@@ -90,32 +90,30 @@ export default function Home() {
               </p>
             </div>
 
-            <ul className="mt-12 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-12 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
               {categorias.map((c, i) => (
-                <li
-                  key={c.title}
-                  data-reveal
-                  style={{ "--i": i % 3 } as React.CSSProperties}
-                  className={`group ${i === 0 ? "sm:col-span-2 lg:row-span-2" : ""}`}
-                >
-                  <a href={`/${c.slug}`} className="flex h-full flex-col">
-                  <div className={`relative overflow-hidden rounded-2xl bg-crema ${i === 0 ? "aspect-[4/3] lg:aspect-auto lg:min-h-0 lg:flex-1" : "aspect-[4/3]"}`}>
+                <li key={c.title} data-reveal style={{ "--i": i % 3 } as React.CSSProperties}>
+                  <a
+                    href={`/${c.slug}`}
+                    className="group relative block aspect-[4/5] overflow-hidden rounded-2xl bg-vino focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vino sm:aspect-[4/3]"
+                  >
                     <Image
                       src={c.image}
                       alt={c.alt}
                       fill
-                      sizes={i === 0 ? "(min-width: 1024px) 66vw, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
-                      className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.04]"
+                      sizes="(min-width: 1024px) 33vw, 50vw"
+                      className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.05]"
                     />
-                    <span className="absolute top-4 left-4 rounded-full bg-crema px-3 py-1 text-xs font-bold tracking-wide uppercase">
-                      0{i + 1}
-                    </span>
-                  </div>
-                  <h3 className={`mt-4 font-display font-extrabold ${i === 0 ? "text-3xl sm:text-4xl" : "text-2xl"}`}>{c.title}</h3>
-                  <p className="mt-1 text-cacao">{c.items.join(" · ")}</p>
-                  <span className="mt-2 inline-flex items-center gap-1 text-sm font-bold underline-offset-4 group-hover:underline">
-                    Ver línea al por mayor <ArrowRight aria-hidden className="size-4" />
-                  </span>
+                    <div className="absolute inset-0 bg-gradient-to-t from-vino/90 via-vino/20 to-transparent transition-opacity duration-500 group-hover:opacity-95" />
+                    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4 text-crema sm:p-6">
+                      <div className="min-w-0">
+                        <h3 className="font-display text-lg leading-tight font-extrabold sm:text-3xl">{c.title}</h3>
+                        <p className="mt-1 hidden text-sm text-crema/80 sm:line-clamp-1 sm:block">{c.items.slice(0, 3).join(" · ")}</p>
+                      </div>
+                      <span className="hidden size-9 shrink-0 place-items-center rounded-full bg-crema text-vino transition-transform sm:grid duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:-rotate-45 sm:size-11">
+                        <ArrowRight aria-hidden className="size-4 sm:size-5" />
+                      </span>
+                    </div>
                   </a>
                 </li>
               ))}
