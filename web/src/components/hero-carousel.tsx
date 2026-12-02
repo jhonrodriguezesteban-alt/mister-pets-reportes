@@ -138,8 +138,8 @@ export function HeroCarousel({ waHref, visitHref }: { waHref: string; visitHref:
       visual: (
         <>
           <Framed
-            src="/images/cachorro.jpg"
-            alt="Cachorro golden retriever corriendo hacia la cámara"
+            src="/images/bodega/entrada-317.jpg"
+            alt="Entrada de la bodega 317 de Mister Pets con estanterías llenas de producto"
             sizes="(min-width: 1024px) 40vw, 90vw"
             className="hc-img inset-x-[4%] top-[8%] bottom-[8%] rotate-1"
           />

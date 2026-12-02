@@ -7,6 +7,7 @@ import { CatalogEmbed } from "@/components/catalog-embed";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { HeroCarousel } from "@/components/hero-carousel";
 import { QuoteForm } from "@/components/quote-form";
+import { BodegaVideo } from "@/components/bodega-video";
 import {
   CATALOG_MESSAGE,
   DIRECCION,
@@ -268,16 +269,57 @@ export default function Home() {
           </div>
         </section>
 
+        {/* BODEGA: video y fotos reales */}
+        <section id="bodega" aria-labelledby="bodega-titulo" className="scroll-mt-32 px-4 py-16 sm:py-24">
+          <div className="mx-auto max-w-7xl">
+            <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end" data-reveal>
+              <h2 id="bodega-titulo" className="font-display text-4xl font-extrabold tracking-tight text-balance sm:text-6xl">
+                Así es nuestra bodega en Puerto Príncipe.
+              </h2>
+              <p className="max-w-md text-lg text-cacao lg:justify-self-end">
+                Producto en estantería, listo para despachar. Ven con cita y míralo en persona.
+              </p>
+            </div>
+            <div className="mt-12 grid gap-4 lg:grid-cols-3 lg:grid-rows-2">
+              <div className="relative overflow-hidden rounded-2xl bg-vino lg:col-span-2 lg:row-span-2" data-reveal>
+                <BodegaVideo
+                  src="/videos/bodega.mp4"
+                  poster="/images/bodega/video-poster.jpg"
+                  label="Recorrido en video por las estanterías de la bodega Mister Pets"
+                  className="aspect-video h-full w-full object-cover"
+                />
+                <span className="absolute top-4 left-4 rounded-full bg-crema px-3 py-1 text-xs font-bold tracking-wide uppercase">Bodega 317 · Bogotá</span>
+              </div>
+              <div className="relative aspect-video overflow-hidden rounded-2xl lg:aspect-auto" data-reveal style={{ "--i": 1 } as React.CSSProperties}>
+                <Image src="/images/bodega/entrada-317.jpg" alt="Entrada de la bodega 317 con estanterías de producto al fondo" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+              </div>
+              <div className="relative aspect-video overflow-hidden rounded-2xl lg:aspect-auto" data-reveal style={{ "--i": 2 } as React.CSSProperties}>
+                <Image src="/images/bodega/estanterias-2.jpg" alt="Estanterías de la bodega llenas de juguetes y accesorios para mascotas" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+              </div>
+            </div>
+            <a
+              href={whatsappLink(VISITA_MESSAGE)}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-reveal
+              className="btn mt-8 inline-flex items-center gap-2 rounded-full bg-vino px-6 py-3.5 font-bold text-crema hover:bg-vino-700"
+            >
+              <MessageCircle aria-hidden className="size-5" />
+              Agendar visita a la bodega
+            </a>
+          </div>
+        </section>
+
         {/* NOSOTROS */}
         <section id="nosotros" className="scroll-mt-32 px-4 py-16 sm:py-24">
           <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
             {/* Collage: foto principal, segunda foto superpuesta y sello de la bodega */}
             <div className="relative mx-auto w-full max-w-md pb-[14%] lg:max-w-none" data-reveal>
               <div className="relative aspect-[4/5] w-[76%] overflow-hidden rounded-2xl">
-                <Image src="/images/productos/pechera-gato.jpg" alt="Gato blanco con pechera tejida azul y traílla, del catálogo Mister Pets" fill sizes="(min-width: 1024px) 34vw, 76vw" className="img-parallax object-cover" />
+                <Image src="/images/bodega/mostrador.jpg" alt="Mostrador de Mister Pets con el letrero Importadores y distribuidores y productos en exhibición" fill sizes="(min-width: 1024px) 34vw, 76vw" className="img-parallax object-cover" />
               </div>
               <div className="absolute right-0 bottom-0 aspect-square w-[54%] -rotate-2 overflow-hidden rounded-2xl shadow-xl shadow-vino/20 ring-[6px] ring-crema sm:ring-8">
-                <Image src="/images/productos/fuente.jpg" alt="Gato tomando agua de una fuente para mascotas del catálogo Mister Pets" fill sizes="(min-width: 1024px) 24vw, 54vw" className="object-cover" />
+                <Image src="/images/bodega/cajas-mister-pets.jpg" alt="Cajas de areneros Mister Pets listas para despacho en la bodega" fill sizes="(min-width: 1024px) 24vw, 54vw" className="object-cover" />
               </div>
               <div className="absolute top-[5%] right-[2%] grid size-28 rotate-6 place-items-center rounded-full bg-durazno p-3 text-center shadow-lg shadow-vino/20 sm:size-36">
                 <p className="font-display text-sm leading-tight font-extrabold sm:text-lg">

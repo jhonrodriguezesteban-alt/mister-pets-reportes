@@ -34,8 +34,8 @@ export const landings: Landing[] = [
     h1: "Juguetes para perros y gatos al por mayor.",
     intro:
       "Los juguetes son de lo que más rota en mostrador. Surtimos pet shops, veterinarias y tiendas online con referencias para todas las tallas y edades, directo de importador.",
-    image: "/images/productos/peluches.jpg",
-    alt: "Peluches de pollito para perro del catálogo Mister Pets",
+    image: "/images/productos/juguetes-equipo.jpg",
+    alt: "Cachorro golden con peluches, pelotas y mordedores del catálogo Mister Pets",
     bloques: [
       { title: "Pelotas de caucho", text: "En varios diámetros y pesos, macizas y resistentes para perros que muerden fuerte." },
       { title: "Mordedores", text: "Macizos y con textura, para cachorros y adultos. Ayudan a la limpieza dental." },
@@ -62,8 +62,8 @@ export const landings: Landing[] = [
     h1: "Comederos, bebederos y fuentes al por mayor.",
     intro:
       "Platos de acero, comederos elevados y antirreflujo, bebederos para paseo y fuentes para gato. Una línea que el cliente vuelve a comprar y que sube el ticket de cada venta.",
-    image: "/images/productos/alimentacion.jpg",
-    alt: "Perro comiendo de un comedero doble elevado del catálogo",
+    image: "/images/productos/comederos-equipo.jpg",
+    alt: "Gato comiendo en comedero elevado y variedad de comederos Mister Pets",
     bloques: [
       { title: "Comederos", text: "Sencillos, dobles, elevados y de acero inoxidable, en varios tamaños y colores." },
       { title: "Comederos antirreflujo", text: "Con base inclinada para gatos y razas pequeñas." },
@@ -89,8 +89,8 @@ export const landings: Landing[] = [
     h1: "Areneros y productos de aseo para mascotas al por mayor.",
     intro:
       "Todo lo de higiene que piden en mostrador y en peluquería: areneros, tapetes, bolsas, cepillos y corta uñas, en un mismo pedido.",
-    image: "/images/productos/higiene.jpg",
-    alt: "Gato recibiendo un cepillado con cepillo autolimpiable",
+    image: "/images/productos/areneros-equipo.jpg",
+    alt: "Modelos de areneros tapados para gato del catálogo Mister Pets",
     bloques: [
       { title: "Areneros tapados", text: "13 modelos, en varios colores y tamaños, con pala incluida en varios de ellos." },
       { title: "Areneros abiertos y accesorios", text: "Areneros abiertos, tapetes atrapa-arena, filtros de carbón activado y palas." },

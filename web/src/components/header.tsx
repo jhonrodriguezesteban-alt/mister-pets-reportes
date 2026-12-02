@@ -9,6 +9,7 @@ const nav = [
   { href: "/#productos", label: "Productos" },
   { href: "/#catalogo", label: "Catálogo" },
   { href: "/#clientes", label: "¿Para quién?" },
+  { href: "/#bodega", label: "Bodega" },
   { href: "/#como-comprar", label: "Cómo comprar" },
   { href: "/#cotizar", label: "Cotizar" },
   { href: "/#visitanos", label: "Visítanos" },
