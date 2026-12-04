@@ -31,7 +31,7 @@ export default async function LandingPage({ params }: { params: Promise<{ slug: 
   const l = getLanding(slug);
   if (!l) notFound();
 
-  const wa = whatsappLink(`Hola Mister Pets, vengo de la página "${l.menu}" y quiero una cotización mayorista.`);
+  const wa = whatsappLink(`Hola Mister Pets, vengo de la página web misterpets.co (${l.menu}) y quiero ver el catálogo y una cotización mayorista.`);
   const otras = landings.filter((x) => x.slug !== l.slug);
   const faqLd = {
     "@context": "https://schema.org",

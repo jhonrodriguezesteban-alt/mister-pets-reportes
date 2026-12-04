@@ -45,7 +45,7 @@ export function QuoteForm({ lineaInicial, origen = "inicio" }: { lineaInicial?: 
     }
     setError("");
     const msg = [
-      "Hola Mister Pets, quiero una cotización mayorista.",
+      "Hola Mister Pets, vengo de la página web misterpets.co y quiero una cotización mayorista.",
       `• Nombre: ${nombre}`,
       negocio && `• Negocio: ${negocio}`,
       `• Tipo de negocio: ${tipo}`,
