@@ -12,7 +12,7 @@ export function whatsappLink(message: string) {
 }
 
 export const CATALOG_MESSAGE =
-  "Hola Mister Pets, tengo un negocio de mascotas y quiero recibir el catálogo mayorista.";
+  "Hola Mister Pets, vengo de la página web misterpets.co. Tengo un negocio de mascotas y quiero ver el catálogo mayorista.";
 
 // Catálogo Mayorista en Canva (diseño "Catálogo", sin precios). Enlace de vista pública.
 export const CATALOGO_CANVA_URL = "https://www.canva.com/design/DAHYA_nN6w8/11h-uMBRWWkbT2mX9FksNg/view";
@@ -26,7 +26,7 @@ export const PEDIDO_MINIMO_TEXTO = `${PEDIDO_MINIMO_BOGOTA} en Bogotá · ${PEDI
 export const DIRECCION = "Calle 10 #20-35, Bodega 317, CC Puerto Príncipe, Bogotá";
 export const HORARIO = "Lunes a viernes 9:00 a.m. – 5:00 p.m. · Sábados 9:00 a.m. – 2:00 p.m.";
 export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Calle 10 #20-35 Centro Comercial Puerto Príncipe, Bogotá")}`;
-export const VISITA_MESSAGE = "Hola Mister Pets, quiero agendar una cita para visitar la bodega.";
+export const VISITA_MESSAGE = "Hola Mister Pets, vengo de la página web misterpets.co y quiero agendar una cita para visitar la bodega.";
 
 export const stats = [
   { value: "+400", label: "referencias para tu negocio" },
